@@ -3,8 +3,7 @@
 __pycache__/
 *.py[cod]
 
-# Source and generated datasets are kept out of the public repository
-/data/
+
 
 # Local editor configuration
 .vscode/
